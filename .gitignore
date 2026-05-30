@@ -1,0 +1,17 @@
+.env
+backend/.env
+*.db
+*.db-shm
+*.db-wal
+booking_mvp.db
+venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+node_modules/
+frontend/dist/
+logs/
+static/uploads/
+.cursor/
+.DS_Store
+Thumbs.db
